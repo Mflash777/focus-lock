@@ -1,0 +1,38 @@
+{
+  "blocked_sites": [
+    "youtube.com", "www.youtube.com", "m.youtube.com", "music.youtube.com", "youtu.be",
+    "instagram.com", "www.instagram.com", "i.instagram.com",
+    "tiktok.com", "www.tiktok.com", "m.tiktok.com", "vm.tiktok.com",
+    "poki.com", "www.poki.com", "crazygames.com", "www.crazygames.com",
+    "coolmathgames.com", "www.coolmathgames.com", "miniclip.com", "www.miniclip.com",
+    "kongregate.com", "www.kongregate.com", "armorgames.com", "y8.com", "www.y8.com",
+    "friv.com", "www.friv.com", "kizi.com", "lagged.com", "itch.io",
+    "roblox.com", "www.roblox.com", "now.gg", "slither.io", "krunker.io", "shellshock.io", "1v1.lol"
+  ],
+  "browser_blocked": [
+    "youtube.com", "youtu.be", "ytimg.com", "googlevideo.com", "youtube-nocookie.com",
+    "instagram.com", "cdninstagram.com", "fbcdn.net",
+    "tiktok.com", "tiktokcdn.com", "tiktokcdn-us.com", "tiktokv.com",
+    "poki.com", "crazygames.com", "coolmathgames.com", "miniclip.com", "kongregate.com",
+    "armorgames.com", "y8.com", "friv.com", "kizi.com", "agame.com", "addictinggames.com",
+    "lagged.com", "itch.io", "roblox.com", "now.gg", "gamepix.com", "silvergames.com",
+    "slither.io", "krunker.io", "shellshock.io", "1v1.lol", "geoguessr.com", "chess.com",
+    "lichess.org", "neal.fun", "classroom6x.com", "unblocked-games.com", "games.google.com",
+    "chrome://dino", "edge://surf"
+  ],
+  "blocked_apps": [
+    "steam.exe", "steamwebhelper.exe",
+    "EpicGamesLauncher.exe",
+    "RobloxPlayerBeta.exe",
+    "MinecraftLauncher.exe", "Minecraft.Windows.exe",
+    "Battle.net.exe",
+    "RiotClientServices.exe", "LeagueClient.exe", "VALORANT-Win64-Shipping.exe",
+    "FortniteClient-Win64-Shipping.exe"
+  ],
+  "protected_apps": [
+    "Bluebook.exe", "claude.exe", "chrome.exe",
+    "python.exe", "pythonw.exe", "explorer.exe"
+  ],
+  "default_minutes": 50,
+  "quit_phrase": "I am choosing to stop working early and I know I will regret it"
+}
